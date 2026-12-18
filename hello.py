@@ -1,1 +1,2 @@
-print("hello github, this is Mayorhacks")
+for i in [0,1,2,3,] :
+	print(i) 
